@@ -1,0 +1,18 @@
+export const letterParagraphs = [
+  "Confesso que, quando comecei a conversar com você, não imaginava que acabaria escrevendo algo assim.",
+  "No começo foi tudo muito despretensioso, só uma conversa, uma resenha e nada além disso. Mas, conforme fui conhecendo um pouquinho mais de você, comecei a ter vontade de descobrir quem você realmente é.",
+  "E acho que uma das coisas que mais me chamou a atenção foi perceber que existem algumas coisas em você com as quais eu me identifico.",
+  "Não sei exatamente explicar, mas, de alguma forma, senti uma familiaridade. Como se, mesmo sem conhecer sua história, eu conseguisse perceber que existe muito mais aí dentro do que aquilo que aparece nas primeiras conversas.",
+  "Acho que todo mundo carrega suas próprias histórias, experiências, momentos bons e outros nem tanto. E ninguém precisa ser perfeito para ser interessante ou merecer carinho.",
+  "Não estou dizendo que sei pelo que você passou, porque não sei. Também não quero presumir nada sobre sua vida.",
+  "Só queria que você soubesse que minha curiosidade sobre você vai muito além da sua aparência.",
+  "Eu sei que talvez muitas pessoas se aproximem porque acham você bonita. E, sinceramente, eu também acho. Mas o que me fez continuar querendo conversar foi a vontade de descobrir a pessoa por trás disso.",
+  "Queria conhecer seus gostos, suas manias, suas opiniões, suas histórias, seu jeito de enxergar o mundo e até aquelas pequenas coisas que talvez você nem perceba que fazem parte de quem você é.",
+  "E não estou falando de namoro, compromisso ou qualquer expectativa desse tipo.",
+  "Estou falando de uma oportunidade.",
+  "Uma oportunidade de conversar, de compartilhar momentos, de rir de coisas bobas e de conhecer um ao outro sem pressa.",
+  "Talvez você nem imagine, mas eu me importo com a forma como você está e espero que as coisas estejam bem por aí. Não precisa existir um motivo especial para desejar coisas boas a alguém.",
+  "Não sei o que você vai pensar ao ler tudo isso, e está tudo bem. Não escrevi esperando uma resposta específica.",
+  "Só achei que seria legal deixar essas palavras registradas, porque algumas pessoas acabam despertando nossa curiosidade de um jeito diferente.",
+  "E você acabou despertando a minha.",
+];
